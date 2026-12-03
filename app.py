@@ -27,7 +27,7 @@ def main():
         height=880,
         min_size=(1024, 720),
         resizable=True,
-        background_color="#2563eb"
+        background_color="#0b2545"
     )
     webview.start()
 
